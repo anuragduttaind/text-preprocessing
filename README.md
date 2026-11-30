@@ -24,7 +24,6 @@ The example paragraph is very small, so the notebook is a learning reference, no
 .
 ├── notebooks/
 │   └── nlp-text-preprocessing.ipynb
-├── LICENSE
 ├── README.md
 └── requirements.txt
 ```
